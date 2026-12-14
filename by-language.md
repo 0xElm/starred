@@ -43,6 +43,7 @@
 - [MLIR](#mlir)
 - [Makefile](#makefile)
 - [Markdown](#markdown)
+- [Max](#max)
 - [MoonScript](#moonscript)
 - [NCL](#ncl)
 - [Nix](#nix)
@@ -1657,6 +1658,10 @@
 - [NixOS/rfcs](https://github.com/NixOS/rfcs) - The Nix community RFCs
 - [Gabriella439/nixos-in-production](https://github.com/Gabriella439/nixos-in-production) - Source files for the book "NixOS in Production"
 
+## Max 
+
+- [trailofbits/brotli-checker](https://github.com/trailofbits/brotli-checker) - Claude Code and Codex skill for finding potentially vulnerable Brotli copies and guiding updates for CVE-2026-111497.
+
 ## MoonScript 
 
 - [luarocks/luarocks-site](https://github.com/luarocks/luarocks-site) - LuaRocks website and module host
@@ -2024,7 +2029,6 @@
 - [trailofbits/pylock-attestations](https://github.com/trailofbits/pylock-attestations) - CLI tool to add attestation identities to `pylock.toml` files
 - [trailofbits/graphtage](https://github.com/trailofbits/graphtage) - A semantic diff utility and library for tree-like files such as JSON, JSON5, XML, HTML, YAML, and CSV.
 - [trailofbits/dropkit](https://github.com/trailofbits/dropkit) - A CLI tool for managing DigitalOcean droplets with automated setup, SSH configuration, and lifecycle management.
-- [trailofbits/brotli-checker](https://github.com/trailofbits/brotli-checker) - Claude Code and Codex skill for finding potentially vulnerable Brotli copies and guiding updates for CVE-2026-111497.
 - [trailofbits/trailmark](https://github.com/trailofbits/trailmark) - Build and query a graph database representation of source code
 - [trailofbits/publications](https://github.com/trailofbits/publications) - Publications from Trail of Bits
 - [corelight/packet_replay](https://github.com/corelight/packet_replay) - Send pcaps via GENEVE or VXLAN tunnels

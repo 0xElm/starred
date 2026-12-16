@@ -334,7 +334,6 @@
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem
 - [charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all 💘
 - [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) - Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem
-- [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) - An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
 - [casdoor/casdoor](https://github.com/casdoor/casdoor) - An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, 
 
 ## agents 
@@ -3846,7 +3845,7 @@
 - [sval-rs/sval](https://github.com/sval-rs/sval) - A lightweight, no-std, object-safe, serialization-only framework for Rust
 - [rust-lang/std-dev-guide](https://github.com/rust-lang/std-dev-guide) - Guide for standard library developers
 - [jyn514/pillar-of-autumn](https://github.com/jyn514/pillar-of-autumn) - Talk to a base model before it's been through post-training. Runs locally on your computer.
-- [fitchmultz/pi-codex-goal](https://github.com/fitchmultz/pi-codex-goal) - Codex-style goal tracking and continuation for pi.
+- [fitchmultz/pi-codex-goal](https://github.com/fitchmultz/pi-codex-goal) - Give Pi a persistent goal so it keeps working until it finishes, needs input, or hits a token limit.
 - [willnorris/simpleproxy](https://github.com/willnorris/simpleproxy) - simple containerized HTTP reverse proxy
 - [willnorris/tools](https://github.com/willnorris/tools) - Assorted Go command line tools
 - [willnorris/httpexec](https://github.com/willnorris/httpexec) - 

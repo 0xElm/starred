@@ -784,7 +784,7 @@
 - [RobinUS2/golang-moving-average](https://github.com/RobinUS2/golang-moving-average) - Moving average implementation for Go
 - [bicomsystems/go-libzfs](https://github.com/bicomsystems/go-libzfs) - go language link to libzfs C library
 - [problame/go-netssh](https://github.com/problame/go-netssh) - Package netssh provides net.Conn and net.Listener that uses the ssh binary + authorized_keys file as a transport.
-- [Debian/dh-make-golang](https://github.com/Debian/dh-make-golang) - Automatically creates Debian packaging for Go packages
+- [Debian/dh-make-golang](https://github.com/Debian/dh-make-golang) - Automatically creates Debian packaging for Go packages (git mirror)
 - [uber-go/nilaway](https://github.com/uber-go/nilaway) - Static analysis tool to detect potential nil panics in Go code
 - [uber-go/ratelimit](https://github.com/uber-go/ratelimit) - A Go blocking leaky-bucket rate limit implementation
 - [Debian/ratelimit](https://github.com/Debian/ratelimit) - A Go blocking leaky-bucket rate limit implementation
@@ -2241,7 +2241,6 @@
 - [moxie0/TACKpy](https://github.com/moxie0/TACKpy) - A tool (and library) for TACKs
 - [moxie0/chapcrack](https://github.com/moxie0/chapcrack) - 
 - [moxie0/sslstrip](https://github.com/moxie0/sslstrip) - A tool for exploiting Moxie Marlinspike's SSL "stripping" attack.
-- [bee-san/pyWhat](https://github.com/bee-san/pyWhat) - 🐸   Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is! 🧙‍♀️
 - [robinhood/faust](https://github.com/robinhood/faust) - Python Stream Processing
 - [robinhood/thorn](https://github.com/robinhood/thorn) - Easy Webhooks for Python
 - [celery/celery](https://github.com/celery/celery) - Distributed Task Queue (development branch)
@@ -2698,7 +2697,7 @@
 - [openebs/mayastor](https://github.com/openebs/mayastor) - Dynamically provision Stateful Persistent Replicated Cluster-wide Fabric Volumes & Filesystems for Kubernetes that is provisioned from an optimized NVME SPDK backend data storage stack.
 - [stoolap/stoolap](https://github.com/stoolap/stoolap) - A Modern Embedded SQL Database written in Rust
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
-- [jvanbuel/flowrs](https://github.com/jvanbuel/flowrs) - Flowrs is a TUI application for Apache Airflow that allows you to monitor, inspect and trigger Airflow DAGs from the comforts of your terminal.
+- [jvanbuel/flowrs](https://github.com/jvanbuel/flowrs) - k9s-style terminal UI for Apache Airflow: monitor DAGs, runs, task and logs across self-hosted Airflow, MWAA, Composer and Astronomer.
 - [sharkdp/numbat](https://github.com/sharkdp/numbat) - A statically typed programming language for scientific computations with first class support for physical dimensions and units
 - [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler) - The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte
 - [lapce/floem](https://github.com/lapce/floem) - A native Rust UI library with fine-grained reactivity
@@ -2733,6 +2732,7 @@
 - [PeerDB-io/rust-peerdb-example](https://github.com/PeerDB-io/rust-peerdb-example) - 
 - [PeerDB-io/ab-scale-testing](https://github.com/PeerDB-io/ab-scale-testing) - 
 - [jgao54/rrb-tree-rs](https://github.com/jgao54/rrb-tree-rs) - Learning about RRB and Rust
+- [bee-san/pyWhat](https://github.com/bee-san/pyWhat) - 🐸   Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is! 🧙‍♀️
 - [bee-san/Ares](https://github.com/bee-san/Ares) - Automated decoding of encrypted text without knowing the key or ciphers used
 - [o2sh/onefetch](https://github.com/o2sh/onefetch) - Command-line Git information tool
 - [bee-san/Ciphey](https://github.com/bee-san/Ciphey) - ⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡

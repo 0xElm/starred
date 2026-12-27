@@ -335,7 +335,6 @@
 - [Exodus-Privacy/website](https://github.com/Exodus-Privacy/website) - Website of non-profit Exodus Privacy
 - [swiss/oss-catalog](https://github.com/swiss/oss-catalog) - Open Source Software Catalog
 - [tailscale-dev/tclip](https://github.com/tailscale-dev/tclip) - A pastebin for Tailscale users
-- [OWASP/wstg](https://github.com/OWASP/wstg) - The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 - [zalando/restful-api-guidelines](https://github.com/zalando/restful-api-guidelines) - A model set of guidelines for RESTful APIs and Events, created by Zalando
 - [digitalocean/wave](https://github.com/digitalocean/wave) - Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰
 - [cli-guidelines/cli-guidelines](https://github.com/cli-guidelines/cli-guidelines) - A guide to help you write better command-line programs, taking traditional UNIX principles and updating them for the modern day.
@@ -624,7 +623,7 @@
 - [zalando/postgres-operator](https://github.com/zalando/postgres-operator) - Postgres operator creates and manages PostgreSQL clusters running in Kubernetes
 - [zalando/skipper](https://github.com/zalando/skipper) - An HTTP router and reverse proxy for service composition, including use cases like Kubernetes Ingress
 - [psic4t/qcal](https://github.com/psic4t/qcal) - CLI calendar application for CalDAV servers
-- [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) - A developer-friendly API for converting many document formats into PDF files, and more!
+- [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) - A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.
 - [guttermonk/bleamd](https://github.com/guttermonk/bleamd) - Fast, interactive markdown viewer with powerful search, full customization, and clickable links for terminal-centric workflows.
 - [mitchellh/websocket-fork](https://github.com/mitchellh/websocket-fork) - Minimal and idiomatic WebSocket library for Go
 - [slackhq/go-audit](https://github.com/slackhq/go-audit) - go-audit is an alternative to the auditd daemon that ships with many distros
@@ -1207,7 +1206,7 @@
 - [wireapp/wai](https://github.com/wireapp/wai) - Haskell Web Application Interface
 - [wireapp/hasql-pool](https://github.com/wireapp/hasql-pool) - A pool of connections for Hasql
 - [wireapp/hasql-migration](https://github.com/wireapp/hasql-migration) - A port of postgresql-simple-migration for use with hasql
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [cafkafk/maid](https://github.com/cafkafk/maid) - Cleanup "Script" In Haskell
 - [javgh/watchdog](https://github.com/javgh/watchdog) - Simple control structure for Haskell to re-try an action with exponential backoff
 - [dylex/postgresql-typed](https://github.com/dylex/postgresql-typed) - Haskell PostgreSQL library with compile-time type inference
@@ -1309,6 +1308,7 @@
 - [earendil-works/website](https://github.com/earendil-works/website) - 
 - [ogulcancelik/agent-skills](https://github.com/ogulcancelik/agent-skills) - Small, opinionated, agent-agnostic skills for coding agents
 - [NixOS/nix-pills](https://github.com/NixOS/nix-pills) - 
+- [OWASP/wstg](https://github.com/OWASP/wstg) - The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 - [crossplane-contrib/crossview](https://github.com/crossplane-contrib/crossview) - A web-based dashboard for visualizing, monitoring, and troubleshooting Crossplane resources across Kubernetes clusters, with real-time updates, resource relationships, and infrastructure insights.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [andrewrk/groovebasin](https://github.com/andrewrk/groovebasin) - Music player server with a web-based user interface.
@@ -2446,9 +2446,9 @@
 - [astral-sh/astral-codec](https://github.com/astral-sh/astral-codec) - Fast, async format encoder/decoders for Rust
 - [peetzweg/papr](https://github.com/peetzweg/papr) - Command line tool to generate a PDF Calendars
 - [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) - Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.
-- [aetosdios27/kiban](https://github.com/aetosdios27/kiban) - A durable LSM-tree storage engine exploring WALs, memtables, SSTables, compaction, and crash recovery from first principles.
+- [aetosdios27/kiban](https://github.com/aetosdios27/kiban) - Durable LSM-tree storage engine in Rust with WAL, memtables, SSTables, compaction, and crash recovery.
 - [aetosdios27/Styx](https://github.com/aetosdios27/Styx) - A from-scratch BitTorrent engine in Rust with peer wire, trackers, DHT, magnets, verified storage, and seeding.
-- [aetosdios27/kurogane](https://github.com/aetosdios27/kurogane) - Kurogane is a from-scratch Rust implementation of Raft and a replicated in-memory key/value state machine.
+- [aetosdios27/kurogane](https://github.com/aetosdios27/kurogane) - Raft consensus engine and replicated in-memory key-value store in Rust.
 - [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd) - Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.
 - [eisbaw/nix-p2p](https://github.com/eisbaw/nix-p2p) - Decentralized Nix binary cache: localhost substituter, signed-metadata passthrough, p2p NAR transfer
 - [cloudflare/boring](https://github.com/cloudflare/boring) - BoringSSL bindings for the Rust programming language.

@@ -2373,7 +2373,7 @@
 ## haskell 
 
 - [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) - SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [dylex/postgresql-typed](https://github.com/dylex/postgresql-typed) - Haskell PostgreSQL library with compile-time type inference
 - [hspec/hspec](https://github.com/hspec/hspec) - A Testing Framework for Haskell
 - [dmjio/envy](https://github.com/dmjio/envy) - :angry: Environmentally friendly environment variables
@@ -2522,7 +2522,7 @@
 - [gatling/gatling](https://github.com/gatling/gatling) - Modern Load Testing as Code
 - [dbeaver/dbeaver-common](https://github.com/dbeaver/dbeaver-common) - Common utils and dependencies for all DBeaver projects
 - [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) - Free universal database tool and SQL client
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [airbytehq/airbyte](https://github.com/airbytehq/airbyte) - Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.
 - [boltffi/boltffi](https://github.com/boltffi/boltffi) - A high-performance multi-language bindings generator for Rust, up to 1,000x faster than UniFFI. Ship Rust libraries that feels native to Python, Swift, Kotlin, and more
 - [apache/drill](https://github.com/apache/drill) - Apache Drill is a distributed MPP query layer for self describing data
@@ -2638,7 +2638,7 @@
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e
 - [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) - high-performance graph database for real-time use cases
 - [graphgeeks-lab/awesome-graph-universe](https://github.com/graphgeeks-lab/awesome-graph-universe) - A curated list of resources for graph-related topics, including graph databases, analytics and science
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [knowsys/nemo](https://github.com/knowsys/nemo) - A fast in-memory rule engine
 - [brettkromkamp/awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management) - A curated list of amazingly awesome articles, people, applications, software libraries and projects related to the knowledge management space
 - [semantica-agi/semantica](https://github.com/semantica-agi/semantica) - Graph-Native Semantic Layer for Trustworthy Enterprise AI
@@ -3594,10 +3594,10 @@
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [unclebob/ub-mode](https://github.com/unclebob/ub-mode) - 
 - [peetzweg/papr](https://github.com/peetzweg/papr) - Command line tool to generate a PDF Calendars
-- [aetosdios27/kiban](https://github.com/aetosdios27/kiban) - A durable LSM-tree storage engine exploring WALs, memtables, SSTables, compaction, and crash recovery from first principles.
+- [aetosdios27/kiban](https://github.com/aetosdios27/kiban) - Durable LSM-tree storage engine in Rust with WAL, memtables, SSTables, compaction, and crash recovery.
 - [aetosdios27/Konto](https://github.com/aetosdios27/Konto) - A double-entry accounting engine on PostgreSQL with typed financial primitives, enforced invariants, and agent-safe execution.
 - [aetosdios27/Styx](https://github.com/aetosdios27/Styx) - A from-scratch BitTorrent engine in Rust with peer wire, trackers, DHT, magnets, verified storage, and seeding.
-- [aetosdios27/kurogane](https://github.com/aetosdios27/kurogane) - Kurogane is a from-scratch Rust implementation of Raft and a replicated in-memory key/value state machine.
+- [aetosdios27/kurogane](https://github.com/aetosdios27/kurogane) - Raft consensus engine and replicated in-memory key-value store in Rust.
 - [siemens/debsbom](https://github.com/siemens/debsbom) - SBOM tooling for Debian-based distributions
 - [eisbaw/nemlig_cli](https://github.com/eisbaw/nemlig_cli) - Command-line-interface for nemlig.com, danish delivery service
 - [mped-oticon/freedombox](https://github.com/mped-oticon/freedombox) - Demo: NixOS VM encrypted via git-secret and justfile for convenience
@@ -5385,7 +5385,7 @@
 - [Gabriella439/grace](https://github.com/Gabriella439/grace) - A prompt engineering functional programming language
 - [briar-systems/mach](https://github.com/briar-systems/mach) - A systems language for everything. Faster than speed of sound. No LLVM, no libc, just mach to the core.
 - [CatalaLang/catala](https://github.com/CatalaLang/catala) - Programming language for literate programming law specification
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [sharkdp/numbat](https://github.com/sharkdp/numbat) - A statically typed programming language for scientific computations with first class support for physical dimensions and units
 
 ## project-management 
@@ -5472,7 +5472,7 @@
 - [devpi/devpi](https://github.com/devpi/devpi) - Python PyPi staging server and packaging, testing, release tool
 - [SQLMesh/sqlmesh](https://github.com/SQLMesh/sqlmesh) - Scalable and efficient data transformation framework - backwards compatible with dbt.
 - [mypyc/mypyc](https://github.com/mypyc/mypyc) - Compile type annotated Python to fast C extensions
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [airbytehq/airbyte](https://github.com/airbytehq/airbyte) - Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.
 - [gyptazy/ProxLB](https://github.com/gyptazy/ProxLB) - ProxLB - An advanced resource scheduler and load balancer for Proxmox clusters.
 - [DataKitchen/dataops-testgen](https://github.com/DataKitchen/dataops-testgen) - Open-source data quality tool: profiles tables, generates data quality tests from the profiling results, and runs them on a schedule with freshness, volume, and schema monitoring. Web UI, REST API, an
@@ -5947,7 +5947,7 @@
 ## scala 
 
 - [gatling/gatling](https://github.com/gatling/gatling) - Modern Load Testing as Code
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [pantsbuild/pants](https://github.com/pantsbuild/pants) - The Pants Build System
 - [yahoo/CMAK](https://github.com/yahoo/CMAK) - CMAK is a tool for managing Apache Kafka clusters
 
@@ -5979,7 +5979,6 @@
 - [zeek/zeek](https://github.com/zeek/zeek) - Zeek is a powerful network analysis framework that is much different from the typical IDS you may know.
 - [shadowsocks/shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) - A Rust port of shadowsocks
 - [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) - 🦄  A curated list of privacy & security-focused software and services
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [nanovms/nanos](https://github.com/nanovms/nanos) - A kernel designed to run one and only one application in a virtualized environment
 - [google/syzkaller](https://github.com/google/syzkaller) - syzkaller is an unsupervised coverage-guided kernel fuzzer
 - [fleetdm/fleet](https://github.com/fleetdm/fleet) - AI-native device management for every OS
@@ -6602,7 +6601,7 @@
 - [directus/directus](https://github.com/directus/directus) - The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.
 - [codennomad/analytics-saas](https://github.com/codennomad/analytics-saas) - Production-Grade Real-Time Analytics Platform | Multi-tenant SaaS with sub-200ms ingestion, ClickHouse OLAP, and enterprise-grade observability. Built with TypeScript, Fastify, Next.js, and Kubernetes
 - [ryanrasti/typenix](https://github.com/ryanrasti/typenix) - Full typing for Nix based on TypeScript
-- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Graph programming language
+- [CategoricalData/hydra](https://github.com/CategoricalData/hydra) - Translingual programming: one program, every language. Write a program once in Hydra and use it as ordinary source code in numerous mainstream programming languages. Hydra programs are graphs, so its 
 - [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) - Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
 - [pinterest/querybook](https://github.com/pinterest/querybook) - Querybook is a Big Data Querying UI, combining collocated table metadata and a simple notebook interface.
 - [taskforcesh/bullmq](https://github.com/taskforcesh/bullmq) - BullMQ - Message Queue and Batch processing for NodeJS, Python, .NET, Elixir, Rust, PHP and Golang based on Redis or PostgreSQL

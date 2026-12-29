@@ -3794,7 +3794,7 @@
 - [antithesishq/postgres-workload](https://github.com/antithesishq/postgres-workload) - {✱} Testing Postgres on Antithesis
 - [percona/percona-xtradb-cluster](https://github.com/percona/percona-xtradb-cluster) - A High Scalability Solution for MySQL Clustering and High Availability
 - [antithesishq/percona-xtradb-cluster](https://github.com/antithesishq/percona-xtradb-cluster) - A High Scalability Solution for MySQL Clustering and High Availability
-- [antadesign/anta](https://github.com/antadesign/anta) - Anta is Antithesis design system
+- [antadesign/anta](https://github.com/antadesign/anta) - A design system for web apps
 - [apple/foundationdb](https://github.com/apple/foundationdb) - FoundationDB - the open source, distributed, transactional key-value store
 - [carlsverre/dotfiles](https://github.com/carlsverre/dotfiles) - My personal dotfiles repo
 - [OpenPrinting/go-mfp](https://github.com/OpenPrinting/go-mfp) - MFP: Go libraries and tools for Multi-Function Printers and scanners
